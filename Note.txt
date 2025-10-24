@@ -1,0 +1,19 @@
+1.create enviromrnt for python
+2.python -m venv venv
+3.pip install fastapi 
+
+----To Run The App---
+4.uvicorn main:app --reload
+---To activat the virtual enviromrnt----
+myenvforfApi/Scripts/activate
+
+pydantic is for data validation
+import the pydantic in the base model for data validation
+
+Use swagger in FASTApi by going to the "http://localhost:8000/docs"
+then in Default tab click try it out
+Then click Execute
+
+install sqlAlchemy 
+pip install sqlalchemy psycopg2
+then create database.py
